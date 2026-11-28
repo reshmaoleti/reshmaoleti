@@ -15,7 +15,7 @@
 
 📚 Currently Upskilling in : Master Python 2027 Edition, DevOps techniques, Tailwind CSS Advanced Level
 ## Ask Me on <a href="https://stackoverflow.com/questions/ask?tags=reshma-oleti" target="blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" width="30" alt="stack overflow logo"  /></a> or <a href="https://calendly.com/reshmaoleti/30min" target="blank"><img src="https://calendlycms.com/api/media/file/10120456527767-1771966594803.jpg" width="120" alt="calendely logo"  /></a> :
-<img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmt0OGR4M3lxYXo4YnhxdjVnOGIwOWZuOWV4Y2E4OWdlbWZzaWdtZiZlcD12MV91c2VyX2Zhdm9yaXRlcyZjdD1z/wojDgQO1mtqLffaLDf/giphy.gif" width="80" alt="Coding Time Reminder">
+<img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmt0OGR4M3lxYXo4YnhxdjVnOGIwOWZuOWV4Y2E4OWdlbWZzaWdtZiZlcD12MV91c2VyX2Zhdm9yaXRlcyZjdD1z/wojDgQO1mtqLffaLDf/giphy.gif" width="79" alt="Upskilling Rocket">
 
 | 🔵 **Python Full Stack** | 🔴 **DevOps** | 🟣 **UX Design** | 🟡 **Cloud Computing** | 🟢 **Digital Marketing** |
 | :--- | :--- | :--- | :--- | :--- |
