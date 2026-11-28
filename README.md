@@ -21,7 +21,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Development with React | Tools & Lifecycle | Figma Principles | With AWS | Hubspot CRM |
 
-# Feautured Projects <img src="https://img.icons8.com/ios-filled/50/7950F2/project.png" width="28">  :
+# My Featured Projects <img src="https://img.icons8.com/ios-filled/50/7950F2/project.png" width="28">  :
 
 <div align="center">
 <table>
