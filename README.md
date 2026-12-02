@@ -55,7 +55,7 @@
 <p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=reshmaoleti&show_icons=true&locale=en&theme=transparent" alt="reshmaoleti" /></p>
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=reshmaoleti&theme=transparent" height="190em" alt="reshmaoleti" style="padding-right: 10px;">
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NjZmaG1yNjJlYmJ6YWF2aDFwMnN0MDB2Z2hsbzFlbWhwaDFjOXZ5eiZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/fUSXQs2iRqwn0Z5u8W/giphy.gif" width="175" alt="GitHub Coffee">
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y25xOWhhNWNiNms2bWg2MXl3b2thOHYwZnFtM3p6NTVudTV2N3lqZyZlcD12MV91c2VyX2Zhdm9yaXRlcyZjdD1z/mLGMXIiGUgYYlOBDVS/giphy.gif" width="180" alt="GitHub Coffee">
 </p>
 
 # My Tech Stack <img src="https://github.com/user-attachments/assets/a43a8020-a7c3-4839-9b26-58494eb0704e" width="30"> :
