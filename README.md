@@ -47,7 +47,7 @@
 <a href="https://www.credly.com/badges/61916b3d-0a46-457e-b7d1-0bedf91d4a6a/public_url" target="blank"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/twitter_thumb_201604_image.png" width="105" alt="AWS Cloud logo"  /></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/reshmaoleti/71517F6AD3EF403F?sharingId=C3DEE9CB4FD507D1" target="_blank"><img src="https://images.credly.com/size/680x680/images/4136ced8-75d5-4afb-8677-40b6236e2672/azure-ai-fundamentals-600x600.png" width="105" alt="Azure AI Fundamentals logo"  /></a>
 <a href="https://www.credly.com/badges/dfe28ced-2a30-4ba0-8f8f-85d0974f4312/public_url" target="_blank"><img src="https://images.credly.com/size/680x680/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" width="105" alt="Aviatrix logo"  /></a>
-<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=3486EF885195DF7A84A8D25CA4187448F1F19300957ED220B62AB8F7DE5A041D" target="_blank"><img src="https://images.credly.com/images/697cf123-74b0-4356-9055-9973471d26d6/03_Oracle_Cloud_Infrastructure_Foundations_Associate.png" width="105" alt="Oracle Cloud logo"  /></a>
+<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=3486EF885195DF7A84A8D25CA4187448F1F19300957ED220B62AB8F7DE5A041D" target="_blank"><img src="https://brm-workforce.oracle.com/pdf/certview/images/Oracle_Associates_Badge_2.png" width="105" alt="Oracle Cloud logo"  /></a>
  
 # My Github Stats <img src="https://github.com/user-attachments/assets/c583870f-097a-451e-9d86-59d3def4d679" width="30">  :
 <div> <a href="https://github.com/reshmaoleti" target="_blank"><img src="https://img.icons8.com/?size=512&id=52539&format=png" width="40" alt="GitHub" target="_blank"></a>
